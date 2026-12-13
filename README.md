@@ -15,4 +15,4 @@
 - Maven
 
 ## 程式畫面
-（請在此處放入程式執行截圖）
+![JavaFX 溫度換算器](temperature.png)
